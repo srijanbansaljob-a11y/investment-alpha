@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05",
+  "timestamp": "2026-12-05T02:59:00.815418+00:00",
+  "screener": {},
+  "pipeline": {
+    "CNC": {
+      "qty": 139.0,
+      "avg_entry_price": 66.65,
+      "market_value": 9072.53,
+      "current_price": 65.27,
+      "unrealized_pl": -191.82,
+      "unrealized_plpc": -0.02071,
+      "cost_basis": 9264.35
+    },
+    "MATX": {
+      "qty": 46.0,
+      "avg_entry_price": 203.03,
+      "market_value": 9402.4,
+      "current_price": 204.4,
+      "unrealized_pl": 63.02,
+      "unrealized_plpc": 0.00675,
+      "cost_basis": 9339.38
+    }
+  }
+}
